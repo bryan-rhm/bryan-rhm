@@ -29,4 +29,3 @@ Certifications:
 <img src="images/aws-architect.png" alt="AWS Solution Architect Associate" width="150" height="150">
 </div>
 
-![Visitors Count](https://profile-counter.glitch.me/bryan-rhm/count.svg)
